@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [6, 7],
+      "theta": 225.0,
+      "alpha": 70.0,
+      "comment": "起点侧压力，测试起步脱困",
+      "detection_zones": [
+        {"r": 7, "p": 0.88}
+      ]
+    }
+  ]
+}

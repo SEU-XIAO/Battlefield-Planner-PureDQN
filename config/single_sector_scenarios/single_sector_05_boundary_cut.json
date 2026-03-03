@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [10, 24],
+      "theta": 180.0,
+      "alpha": 65.0,
+      "comment": "边界切线扇区，测试贴边绕行",
+      "detection_zones": [
+        {"r": 9, "p": 0.82}
+      ]
+    }
+  ]
+}

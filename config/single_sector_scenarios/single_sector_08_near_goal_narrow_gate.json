@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [25, 26],
+      "theta": 45.0,
+      "alpha": 45.0,
+      "comment": "终点窄门，测试最后几步稳定性",
+      "detection_zones": [
+        {"r": 6, "p": 0.9}
+      ]
+    }
+  ]
+}

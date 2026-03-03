@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [24, 23],
+      "theta": 45.0,
+      "alpha": 80.0,
+      "comment": "终点前扇区守卫，测试收尾策略",
+      "detection_zones": [
+        {"r": 8, "p": 0.9}
+      ]
+    }
+  ]
+}

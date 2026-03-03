@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [18, 12],
+      "theta": 315.0,
+      "alpha": 75.0,
+      "comment": "斜向拦截，测试对角线改道",
+      "detection_zones": [
+        {"r": 8, "p": 0.86}
+      ]
+    }
+  ]
+}

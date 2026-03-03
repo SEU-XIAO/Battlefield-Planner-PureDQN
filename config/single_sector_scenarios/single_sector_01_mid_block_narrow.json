@@ -1,0 +1,19 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [15, 15],
+      "theta": 135.0,
+      "alpha": 55.0,
+      "comment": "中心窄扇区，测试基本绕行",
+      "detection_zones": [
+        {"r": 8, "p": 0.85}
+      ]
+    }
+  ]
+}

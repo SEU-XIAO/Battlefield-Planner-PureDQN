@@ -1,0 +1,21 @@
+{
+  "map": {
+    "grid_size": 30,
+    "start_pos": [0, 0],
+    "goal_pos": [29, 29]
+  },
+  "enemies": [
+    {
+      "id": 1,
+      "pos": [15, 13],
+      "theta": 45.0,
+      "alpha": 90.0,
+      "comment": "远端封锁1",
+      "detection_zones": [
+        {"r": 3, "p": 0.95},
+        {"r": 5, "p": 0.5},
+        {"r": 7, "p": 0.25}
+      ]
+    }
+  ]
+}
